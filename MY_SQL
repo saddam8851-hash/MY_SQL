@@ -1,0 +1,13 @@
+CREATE DATABASE practice_db;
+CREATE USER 'devuser'@'localhost' IDENTIFIED BY 'DevPass@123';
+GRANT ALL PRIVILEGES ON practice_db.* TO 'devuser'@'localhost';
+FLUSH PRIVILEGES;
+USE practice_db;
+CREATE TABLE users (
+  id INT PRIMARY KEY AUTO_INCREMENT,
+  name VARCHAR(50),
+  email VARCHAR(50)
+);
+SHOW TABLES;
+DESCRIBE users;
+EXIT;
