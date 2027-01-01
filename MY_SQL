@@ -1,3 +1,6 @@
+sudo mysql -u root -p
+#Use To Inet Mysql
+
 CREATE DATABASE practice_db;
 CREATE USER 'devuser'@'localhost' IDENTIFIED BY 'DevPass@123';
 GRANT ALL PRIVILEGES ON practice_db.* TO 'devuser'@'localhost';
@@ -11,3 +14,6 @@ CREATE TABLE users (
 SHOW TABLES;
 DESCRIBE users;
 EXIT;
+
+#This Command Use To Inter DataBase
+mysql -u devuser -p practice_db
