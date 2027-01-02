@@ -1,0 +1,8 @@
+# Full database backup (mydb)
+docker exec mysql-local mysqldump -u root -proot mydb > C:\Users\sinu4\mydb_backup.sql
+
+# Single table backup (users table)
+docker exec mysql-local mysqldump -u root -proot mydb users > C:\Users\sinu4\users_backup.sql
+
+# Backup file check karna
+dir C:\Users\sinu4\mydb_backup.sql
