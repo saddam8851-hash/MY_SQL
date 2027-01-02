@@ -1,4 +1,4 @@
----->>> Kya-Kya Kiya (Summary)
+---->>>(Summary
 
 1. MySQL Container Run kiya: mysql:8.0 image se mysql-local naam ka container start kiya, port 3306 expose kiya, aur volume 
 mysql_data
@@ -22,3 +22,9 @@ orders
 9. Data Dekha: CLI (SELECT *) aur GUI (Select data) dono se verify kiya.
 
 10. Backup Liya: mysqldump (CLI) aur Adminer (Export) se .sql backup file download ki.
+
+<img width="1016" height="667" alt="image" src="https://github.com/user-attachments/assets/e5f29a79-9254-498f-97e2-fe2cb1ad4306" />
+
+<img width="955" height="353" alt="image" src="https://github.com/user-attachments/assets/99d2eda2-614d-4db0-af0a-39fa4d3b0227" />
+
+   
