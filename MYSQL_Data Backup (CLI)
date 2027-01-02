@@ -6,3 +6,8 @@ docker exec mysql-local mysqldump -u root -proot mydb users > C:\Users\sinu4\use
 
 # Backup file check karna
 dir C:\Users\sinu4\mydb_backup.sql
+
+ #Restore (Backup se wapas import)
+
+ # Backup .sql file ko database me restore karna
+docker exec -i mysql-local mysql -u root -proot mydb < C:\Users\sinu4\mydb_backup.sql
