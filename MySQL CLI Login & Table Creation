@@ -19,3 +19,14 @@ INSERT INTO customers (full_name, phone, city) VALUES
 ('Neha Gupta', '9123456780', 'Mumbai');
 SELECT * FROM customers;
 "
+
+#### Interactive login ke baad andar chalne wali SQL: #####
+
+SHOW TABLES;
+USE mydb;
+DESCRIBE users;
+SELECT * FROM users;
+SELECT * FROM customers;
+SELECT * FROM products;
+SELECT * FROM orders;
+EXIT;
