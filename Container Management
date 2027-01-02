@@ -1,0 +1,16 @@
+# MySQL container run karna
+docker run -d --name mysql-local -e MYSQL_ROOT_PASSWORD=root -e MYSQL_DATABASE=mydb -e MYSQL_USER=devuser -e MYSQL_PASSWORD=devpass -p 3306:3306 -v mysql_data:/var/lib/mysql mysql:8.0
+
+# Container chal raha hai ya nahi dekhna
+docker ps
+
+# Container ke environment variables (password etc.) dekhna
+docker inspect mysql-local --format "{{range .Config.Env}}{{println .}}{{end}}"
+
+# Container logs dekhna
+docker logs mysql-local
+
+# Container stop / start / remove karna
+docker stop mysql-local
+docker start mysql-local
+docker rm -f mysql-local
