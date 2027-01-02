@@ -1,2 +1,6 @@
 # Adminer container run karna (Browser GUI ke liye)
 docker run -d --name adminer -p 8080:8080 adminer
+
+Browser URL: http://localhost:8080
+
+Login details: System: MySQL, Server: host.docker.internal, User: root, Password: root, DB: mydb
